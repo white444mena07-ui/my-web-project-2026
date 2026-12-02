@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>For Manikutty 💗</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:20px;font-family:Georgia,serif;color:#63384f;background:linear-gradient(135deg,#fff0f7,#ffe0ed);text-align:center}.wrap{max-width:760px;margin:auto}.card{background:#ffffffed;border:1px solid #ffc7df;border-radius:25px;padding:28px 20px;margin:18px 0;box-shadow:0 12px 35px #a33a6718}h1{font-size:clamp(38px,9vw,68px);color:#c34b83;margin:12px 0}h2{color:#c34b83}p{font-size:18px;line-height:1.6}button{border:0;border-radius:30px;background:#ed70a9;color:white;padding:13px 22px;font-size:16px;font-weight:bold;margin:7px}.hide{display:none}.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.frame{position:relative;min-height:150px;border:2px dashed #ee9dc1;border-radius:16px;background:#fff5fa;display:grid;place-items:center;overflow:hidden;font:14px Arial;padding:8px}.frame.pic{padding:0;border-style:solid;cursor:zoom-in}.frame img{width:100%;height:180px;object-fit:cover;display:block}.photos .empty{grid-column:1/-1}.del{position:absolute;top:6px;right:6px;margin:0;padding:4px 9px;font-size:13px;background:#ffffffe6;color:#c34b83}.owner,.unlock{margin:16px 0;padding:14px;border-radius:16px;background:#fff2f8}.upbtn{display:inline-block;border-radius:30px;background:#c34b83;color:#fff;padding:13px 22px;font:bold 16px Georgia,serif;cursor:pointer}.status{font-size:15px;margin:8px 0;min-height:1em}.link{background:none;color:#c34b83;font-weight:normal;font-size:14px;padding:6px 10px}.unlock input{border:1px solid #ffc7df;border-radius:30px;padding:12px 16px;font-size:16px}.lightbox{position:fixed;inset:0;background:#3a1428e6;display:grid;place-items:center;padding:20px;z-index:10}.lightbox.hide{display:none}.lightbox img{max-width:100%;max-height:90vh;border-radius:12px}.close{position:absolute;top:12px;right:12px;background:#fff;color:#c34b83}@media(max-width:520px){.photos{grid-template-columns:repeat(2,1fr)}}.note{background:#fff2f8;border-left:4px solid #ed70a9;border-radius:12px;padding:15px;text-align:left}
+
+/* Birthday animations */
+body{overflow-x:hidden}
+.float-heart{position:fixed;bottom:-40px;z-index:0;pointer-events:none;opacity:.65;animation:floatUp 11s linear infinite;font-size:22px}
+.float-heart:nth-of-type(2){left:18%;animation-delay:2s}.float-heart:nth-of-type(3){left:78%;animation-delay:5s}.float-heart:nth-of-type(4){left:90%;animation-delay:8s}
+@keyframes floatUp{0%{transform:translateY(0) rotate(0);opacity:0}12%{opacity:.7}100%{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+.cake{width:118px;height:82px;margin:22px auto 10px;position:relative}
+.cake-base{position:absolute;bottom:0;left:9px;width:100px;height:48px;border-radius:12px 12px 18px 18px;background:linear-gradient(#ffb5d2 0 18%,#f47eae 18%);box-shadow:inset 0 -7px #df6398}
+.cake-base:before{content:"";position:absolute;top:-12px;left:0;width:100px;height:22px;border-radius:50%;background:#fff0f7;border:3px solid #f47eae}
+.candle{position:absolute;left:55px;top:0;width:9px;height:28px;border-radius:4px;background:repeating-linear-gradient(45deg,#fff 0 5px,#f47eae 5px 9px)}
+.flame{position:absolute;top:-18px;left:1px;width:8px;height:14px;border-radius:60% 40% 60% 40%;background:#ffc64d;transform:rotate(45deg);animation:flicker .65s infinite alternate;box-shadow:0 0 13px #ffc64d}
+@keyframes flicker{from{transform:rotate(35deg) scale(.9);opacity:.8}to{transform:rotate(55deg) scale(1.1);opacity:1}}
+.confetti{position:fixed;top:-15px;width:8px;height:13px;z-index:0;pointer-events:none;animation:fall 7s linear infinite}
+.confetti:nth-child(5){left:12%;animation-delay:1s}.confetti:nth-child(6){left:35%;animation-delay:3s}.confetti:nth-child(7){left:63%;animation-delay:2s}.confetti:nth-child(8){left:86%;animation-delay:4s}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+.card{position:relative;z-index:1;animation:softIn .8s ease both}
+@keyframes softIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.note{line-height:1.7}
+</style></head><body>
+<div class="float-heart" style="left:7%">💗</div><div class="float-heart">💕</div><div class="float-heart">💖</div><div class="float-heart">💗</div>
+<div class="confetti" style="left:12%;background:#f28bb8"></div><div class="confetti" style="left:35%;background:#ffd166"></div><div class="confetti" style="left:63%;background:#b7a2ef"></div><div class="confetti" style="left:86%;background:#f28bb8"></div>
+<main class="wrap">
+<section class="card" id="welcome"><div>💗 🎀 💗</div><div class="cake"><div class="candle"><span class="flame"></span></div><div class="cake-base"></div></div><p> A tiny surprise made just for you</p><h1>Hey, Manikutty!</h1><p>Someone has a very important message for you…<br>(No, it's not a homework reminder 😌)</p><button onclick="show('birthday')">Open your surprise ✨</button></section>
+<section class="card hide" id="birthday"><div>🎈 🎂 🎉</div><div class="cake"><div class="candle"><span class="flame"></span></div><div class="cake-base"></div></div><h1>Happy Birthday,<br>Manikutty! 💖</h1><p>Wishing you a day full of laughter, lovely surprises, cake, and all the happiness you deserve.</p><p><b>From Umesh</b> 💌</p><button onclick="show('memories')">See our memories 📸</button></section>
+<section class="card hide" id="memories"><h2>Our Memory Gallery 📷</h2><p>Little moments worth keeping forever 💞</p>
+<div id="gallery" class="photos" aria-live="polite"><div class="frame">Loading memories… 🌸</div></div>
+<div id="owner" class="owner hide">
+<label class="upbtn">📤 Add photos<input id="files" hidden type="file" accept="image/*" multiple onchange="upload(this)"></label>
+<p id="status" class="status"></p>
+<button class="link" onclick="lockOwner()">Lock 🔒</button>
+</div>
+<form id="unlock" class="unlock hide" onsubmit="unlockOwner(event)"><input id="code" type="password" placeholder="Upload code" autocomplete="current-password" required><button>Unlock</button><p id="unlockMsg" class="status"></p></form>
+<button onclick="show('letter')">One more thing… 💌</button>
+<div><button class="link" id="ownerLink" onclick="toggleUnlock()">🔐 Owner</button></div></section>
+<div id="lightbox" class="lightbox hide" onclick="closeBox(event)"><button class="close" aria-label="Close" onclick="closeBox(event,true)">✕</button><img id="boxImg" alt="Memory photo"></div>
+<section class="card hide" id="letter"><h2>Dear Manikutty 💗</h2><div class="note"><p><b>My Dearest Manikutty ❤️</b></p><p>You are someone I always wish to have by my side throughout my life. Every single moment spent with you has become a beautiful memory that I can never forget.</p><p>You have a special way of making even the simplest moments unforgettable. I may not always be perfect, and I may make mistakes sometimes, but you are someone I never want to lose.</p><p>I don’t know what the future holds, but one thing I truly wish for is to have you beside me in every chapter of my life.</p><p>You are truly special to me, Manikutty. ❤️</p><p><b>Happy Birthday, My Manikutty! 💗</b></p><p>With love,<br><b>Umesh ❤️</b></p></div><button onclick="document.getElementById('joke').classList.remove('hide')">Tap for a birthday surprise ❤️</button><p id="joke" class="hide">Why is Manikutty so special? Because even ordinary days become beautiful when she's around! 💗</p><button onclick="show('birthday')">Back ↺</button></section>
+</main><script>
+const OWNER_KEY='galleryUploadCode';let photoList=[];
+function show(id){['welcome','birthday','memories','letter'].forEach(x=>document.getElementById(x).classList.add('hide'));document.getElementById(id).classList.remove('hide');scrollTo(0,0);if(id==='memories')loadPhotos()}
+const $=id=>document.getElementById(id);const code=()=>sessionStorage.getItem(OWNER_KEY);
+async function loadPhotos(){try{const r=await fetch('/api/photos');if(!r.ok)throw 0;photoList=(await r.json()).photos;render()}catch{$('gallery').innerHTML='<div class="frame empty">Could not load the photos right now. Please try again in a moment 💗</div>'}}
+function render(){const g=$('gallery');g.innerHTML='';if(!photoList.length){g.innerHTML='<div class="frame empty">Memories are on their way… 🌷</div>';return}
+photoList.forEach(p=>{const f=document.createElement('div');f.className='frame pic';const im=document.createElement('img');im.src=p.url;im.alt='Memory photo';im.loading='lazy';f.appendChild(im);f.onclick=()=>openBox(p.url);
+if(code()){const d=document.createElement('button');d.className='del';d.textContent='✕';d.title='Remove photo';d.onclick=e=>{e.stopPropagation();removePhoto(p.key)};f.appendChild(d)}g.appendChild(f)})}
+function openBox(url){$('boxImg').src=url;$('lightbox').classList.remove('hide')}
+function closeBox(e,force){if(force||e.target.id==='lightbox')$('lightbox').classList.add('hide')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$('lightbox').classList.add('hide')});
+function toggleUnlock(){if(code()){$('owner').classList.toggle('hide');return}$('unlock').classList.toggle('hide');$('code').focus()}
+async function unlockOwner(e){e.preventDefault();const c=$('code').value;$('unlockMsg').textContent='Checking…';
+const r=await fetch('/api/owner/check',{method:'POST',headers:{'x-upload-code':c}}).catch(()=>null);
+if(r&&r.ok){sessionStorage.setItem(OWNER_KEY,c);$('code').value='';$('unlockMsg').textContent='';$('unlock').classList.add('hide');$('owner').classList.remove('hide');render()}else{$('unlockMsg').textContent=r&&r.status===401?'That code is not right 🙈':'Something went wrong, try again.'}}
+function lockOwner(){sessionStorage.removeItem(OWNER_KEY);$('owner').classList.add('hide');$('status').textContent='';render()}
+// Shrink big phone photos before upload so they load fast for everyone.
+async function shrink(file){if(file.type==='image/gif')return file;try{const bmp=await createImageBitmap(file);const max=2000,sc=Math.min(1,max/Math.max(bmp.width,bmp.height));const c=document.createElement('canvas');c.width=Math.round(bmp.width*sc);c.height=Math.round(bmp.height*sc);c.getContext('2d').drawImage(bmp,0,0,c.width,c.height);const b=await new Promise(r=>c.toBlob(r,'image/jpeg',0.86));return b||file}catch{return file}}
+async function upload(input){const files=[...input.files];input.value='';if(!files.length)return;let done=0,failed=[];
+for(const f of files){$('status').textContent=`Uploading ${done+failed.length+1} of ${files.length}…`;const fd=new FormData();fd.append('photo',await shrink(f),f.name);
+const r=await fetch('/api/photos',{method:'POST',headers:{'x-upload-code':code()},body:fd}).catch(()=>null);
+if(r&&r.ok){done++}else{if(r&&r.status===401){lockOwner();$('status').textContent='Upload code no longer valid. Please unlock again.';return}const m=r?(await r.json().catch(()=>({}))).error:null;failed.push(`${f.name}: ${m||'upload failed'}`)}}
+$('status').textContent=`${done} photo${done===1?'':'s'} added 💖`+(failed.length?` · ${failed.join(' · ')}`:'');loadPhotos()}
+async function removePhoto(key){if(!confirm('Remove this photo from the gallery?'))return;const r=await fetch('/api/photos/'+encodeURIComponent(key),{method:'DELETE',headers:{'x-upload-code':code()}}).catch(()=>null);
+if(r&&r.ok){photoList=photoList.filter(p=>p.key!==key);render()}else alert('Could not remove the photo.')}
+if(code())$('owner').classList.remove('hide');
+</script></body></html>
